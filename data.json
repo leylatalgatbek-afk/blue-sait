@@ -1,0 +1,87 @@
+{
+  "site": {
+    "name": "My Platform",
+    "description": "Modern web platform",
+    "url": "https://example.com",
+    "language": "kz",
+    "theme": {
+      "primaryColor": "#0f172a",
+      "secondaryColor": "#22c55e",
+      "font": "Inter"
+    }
+  },
+
+  "navigation": [
+    { "id": 1, "title": "Home", "link": "/" },
+    { "id": 2, "title": "About", "link": "/about" },
+    { "id": 3, "title": "Services", "link": "/services" },
+    { "id": 4, "title": "Contact", "link": "/contact" }
+  ],
+
+  "heroSection": {
+    "title": "Build Your Future",
+    "subtitle": "Powerful solutions for modern business",
+    "button": {
+      "text": "Get Started",
+      "link": "/signup"
+    },
+    "backgroundImage": "hero.jpg"
+  },
+
+  "users": [
+    {
+      "id": 1,
+      "name": "Aruzhan",
+      "email": "aruzhan@mail.com",
+      "role": "admin",
+      "avatar": "user1.jpg",
+      "createdAt": "2026-02-24"
+    }
+  ],
+
+  "products": [
+    {
+      "id": 101,
+      "title": "Premium Course",
+      "description": "Full web development course",
+      "price": 20000,
+      "currency": "KZT",
+      "discount": 10,
+      "images": ["course1.jpg", "course2.jpg"],
+      "category": "Education",
+      "rating": 4.8,
+      "stock": 15
+    }
+  ],
+
+  "blog": [
+    {
+      "id": 1,
+      "title": "How to Learn Coding",
+      "content": "Coding is important skill in 2026...",
+      "author": "Admin",
+      "createdAt": "2026-02-20",
+      "tags": ["coding", "web", "javascript"]
+    }
+  ],
+
+  "statistics": {
+    "usersCount": 1200,
+    "productsCount": 45,
+    "ordersCount": 320
+  },
+
+  "footer": {
+    "contacts": {
+      "email": "info@example.com",
+      "phone": "+7 700 000 0000",
+      "address": "Kazakhstan"
+    },
+    "social": [
+      { "platform": "Instagram", "link": "https://instagram.com" },
+      { "platform": "Telegram", "link": "https://t.me" },
+      { "platform": "YouTube", "link": "https://youtube.com" }
+    ],
+    "copyright": "© 2026 My Platform"
+  }
+}
